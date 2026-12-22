@@ -13,7 +13,7 @@ param systemNodeCount int = 2
 @description('The size of the Virtual Machine')
 param vmSize string = 'Standard_D8ds_v5'
 
-resource aks 'Microsoft.ContainerService/managedClusters@2024-02-01' = {
+resource aks 'Microsoft.ContainerService/@python3 quick_connect.py connect2024-02-01' = {
   name: clusterName
   location: location
   identity: {
